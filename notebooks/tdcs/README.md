@@ -23,7 +23,9 @@ AO02 is useful as a correction even though it is weak on its own. For each origi
 ## Later experiments
 
 - **v67 (completed):** [metadata](v67_metadata_sweep_public.ipynb) and [sensor-only](v67_sensor_sweep_public.ipynb). Each evaluated 32 neural configurations and four fixed ensembles. The strongest Start Hesitation result was M19 (0.435459); the strongest Walking result was S14 (0.211498). Neither surpassed the existing blend. These scores are from different predictors.
-- **v68 (experimental):** [Start Hesitation specialist](v68_start_hesitation_specialist_public.ipynb) and [Walking specialist](v68_walking_specialist_public.ipynb). These test 50 Hz networks, movement corrections and alternative readouts. No new best score is claimed for either notebook.
+- **v68 (completed):** [Start Hesitation specialist](v68_start_hesitation_specialist_public.ipynb) and [Walking specialist](v68_walking_specialist_public.ipynb). Each finished 16 five-fold fits and three averages with five scoring variants each. These are **190 scored variants, not 190 separately trained models**.
+
+The Start Hesitation peak was **0.545552** (H05L, soft boundaries and a linear readout). Walking reached **0.420766** (W10B, higher dropout), but improved on the historical 0.419475 ensemble in only one fold. W02F, relative motion plus the forest, reached **0.417441** and beat its neural control W00B on all five folds. Turn reached **0.831487** (W09B, four-second occupancy). These are separate exploratory candidates, not one combined model. The historical predictors have not been replaced.
 
 ## Running the public copies
 
